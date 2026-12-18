@@ -7,12 +7,12 @@ Reproducible evaluation artifacts, cross-validation metrics, SHAP feature import
 - \old_metrics.csv\ & \untuned_folds.csv\ — Per-fold cross-validation metrics
 - \	uning.csv\ — Hyperparameter tuning summary
 - \paired_brier.csv\ — Paired Brier score calibration comparison
-- \shap_global.csv\ & \shap_per_fold.csv\ — Global and per-fold SHAP importance
-- \sent_coverage.csv\, \photo_coverage.csv\, \meta_coverage.csv\ — Feature coverage stats
+- \shap_global.csv\ & \shap_per_fold.csv\ — Global and per-fold SHAP feature importance
+- \sent_coverage.csv\, \photo_coverage.csv\, \meta_coverage.csv\ — Feature coverage statistics
 - \private_oof.csv\ — Out-of-fold predictions
 - \eplay.csv\ — Replay evaluation summary
 - \manifest.json\ — Artifact manifest
 
 ## Links
-- **Kaggle Notebook:** [لینک نوت‌بوک pawtwin-ai-v4-advanced-intelligence را اینجا بگذارید]
-- **Demo Video (YouTube):** [لینک ویدیوی یوتیوب را اینجا بگذارید]
+- **Kaggle Notebook:** https://www.kaggle.com/code/YOUR_USERNAME/pawtwin-ai-v4-advanced-intelligence
+- **Demo Video (YouTube):** https://youtu.be/YOUR_VIDEO_ID
